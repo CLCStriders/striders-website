@@ -30,11 +30,11 @@ const options: FixturesConfig = {
   columnDefs: [
     { targets: [1, 4], visible: false, searchable: false },
     { targets: 0, className: 'all dt-nowrap', orderData: [1] },
-    { targets: 2, className: 'all dt-wrap' },
-    { targets: 2, responsivePriority: 1 },
-    { targets: 0, responsivePriority: 2 },
-    { targets: 5, responsivePriority: 3 },
-    { targets: 3, responsivePriority: 4 },
+    // Race names wrap between words, never down to a few letters per line.
+    { targets: 2, className: 'all dt-wrap-words' },
+    // Distance and terrain are columns on screens wider than 768px. On phones they move
+    // into each row's expandable details, so the race name gets the width.
+    { targets: [3, 5], className: 'min-tablet-l' },
   ],
 }
 
