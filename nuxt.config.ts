@@ -25,6 +25,8 @@ export default defineNuxtConfig({
       owner: "CLCStriders", // your GitHub/GitLab username or organization
       repo: "striders-website", // your repository name
       branch: "main", // the branch to commit to (default: 'main')
+      // The repo is public, so editors only grant access to public repos when signing in.
+      private: false,
     },
     route: '/admin',
   },
