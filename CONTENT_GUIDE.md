@@ -66,7 +66,6 @@ We're always looking for volunteers to help at races! Here's how you can get inv
 - Helping at Race HQ
 - Course setup
 
-For more information, email <volunteering@clcstriders-runningclub.co.uk>.
 ```
 
 3. (Optional) Add the page to the navigation menu — see
