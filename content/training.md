@@ -2,11 +2,13 @@
 title: CLC Striders Training Sessions
 description: CLC Striders running club training sessions - cheltenham training sessions maps and gpx
 layout: default
+sitemap:
+  loc: /training
 ---
 
 Whether you're fairly new to running, trying out a club for the first time or an experienced athlete chasing PBs, our training has something for you. We cater for a range of paces, so if you can run 4 miles (6.4km) in around 36 minutes or less, come and give us a try.
 
-All our sessions are free for members, and you're welcome to try a few before you join. Members also receive a weekly email with details of the planned sessions. For more information, or to let us know you're coming along for the first time, email [training@clcstriders-runningclub.co.uk](mailto:training@clcstriders-runningclub.co.uk).
+All our sessions are free for members, and you're welcome to try a few before you join. Members also receive a weekly email with details of the planned sessions. For more information, or to let us know you're coming along for the first time, email [training@clcstriders.co.uk](mailto:training@clcstriders-runningclub.co.uk).
 
 **Where we meet:** [CLC Health & Fitness Centre](https://www.google.com/maps/search/?api=1&query=CLC+Health+%26+Fitness+Centre%2C+Malvern+Road%2C+Cheltenham), Malvern Road, on the paved area just inside the main gate. There's free parking behind the centre, and toilets inside (just tell reception you're with the running club).
 
@@ -18,28 +20,34 @@ A sociable 4 or 6 mile run in groups of different paces, each with an experience
 
 ##### Current Monday route: Christmas lights
 
-  - 4M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 4M.gpx" title="Christmas lights 4M route"}
-  - 6M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 6M.gpx" title="Christmas lights 6M route"}
+- 4M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 4M.gpx" title="Christmas lights 4M route"}
+- 6M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 6M.gpx" title="Christmas lights 6M route"}
 
 We change the route every few weeks. Other routes we use include:
 
 - Benhall & Warden Hill
+
   - 4M - :gpx-preview-link{src="/assets/gpx/Benhall & Warden Hill - 4M.gpx" title="Benhall and Warden Hill 4M route"}
   - 6M - :gpx-preview-link{src="/assets/gpx/Benhall & Warden Hill - 6M.gpx" title="Benhall and Warden Hill 6M route"}
 - Christmas lights
+
   - 4M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 4M.gpx" title="Christmas lights 4M route"}
   - 6M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 6M.gpx" title="Christmas lights 6M route"}
 - Honeybourne & Hewlett Rd / Hales Road
+
   - 4M / 6km - :gpx-preview-link{src="/assets/gpx/Honeybourne & Hewlett Rd-Hales Road - 4M.gpx" title="Honeybourne and Hewlett 4M route"}
   - 6M / 10km - :gpx-preview-link{src="/assets/gpx/Honeybourne & Hewlett Rd-Hales Road - 6M.gpx" title="Honeybourne and Hewlett 6M route"}
 - Fiddler's Green & Benhall
+
   - 4M - :gpx-preview-link{src="/assets/gpx/Fiddlers Green & Benhall - 4M.gpx" title="Fiddler's Green and Benhall 4M route"}
   - 6M - :gpx-preview-link{src="/assets/gpx/Fiddlers Green & Benhall - 6M.gpx" title="Fiddler's Green and Benhall 6M route"}
 - Summer route with Pittville Park / Racecourse
+
   - 4M - :gpx-preview-link{src="/assets/gpx/Summer route with Pittville Park - 4M.gpx" title="Summer route with Pittville Park - 4M route"}
   - 6M - :gpx-preview-link{src="/assets/gpx/Summer route with Pittville Park-Racecourse - 6M.gpx" title="Summer route with Pittville Park / Racecourse - 6M route"}
   - 8M - :gpx-preview-link{src="/assets/gpx/Summer route with Pittville Park-Racecourse - 8M.gpx" title="Summer route with Pittville Park / Racecourse - 8M route"}
 - Warden Hill & Hatherley
+
   - 4M - :gpx-preview-link{src="/assets/gpx/Warden Hill & Hatherley - 4M.gpx" title="Warden Hill and Hatherley 4M route"}
   - 6M - :gpx-preview-link{src="/assets/gpx/Warden Hill & Hatherley - 6M.gpx" title="Warden Hill and Hatherley 6M route"}
 
