@@ -1,0 +1,14 @@
+---
+title: Runway 10K November 20th 2011
+description: John Parker claimed a resounding victory in today's Runway 10K, winning the race in a time of 32:07 and finishing more than three minutes ahead of second placed Kyran Hale.
+layout: post
+date: '2011-11-20T17:11:41.000Z'
+---
+
+John Parker claimed a resounding victory in today's Runway 10K, winning the race in a time of 32:07 and finishing more than three minutes ahead of second placed Kyran Hale.
+
+Among the numerous other highlights from a strong Striders'turnout was Amanda Steer who took the prize in her category in a time of 42:11.
+
+The overall winner in the women's race was Lucy Walmsley of Bourton Roadrunners who finished in a time of 39:11.
+
+[Results](/assets/pdf/results/runway10kresultsv2.pdf){target="_blank"}

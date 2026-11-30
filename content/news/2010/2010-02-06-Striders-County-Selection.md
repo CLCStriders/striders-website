@@ -1,0 +1,8 @@
+---
+title: Striders County Selection
+description: Congratulations go out to Will Ferguson, Laura Kent and Ben Pedley who have been selected to represent Gloucestershire on March 13th at Crofton Park Birmingham in the Inter Counties Cross Country Championships. I would also like to Congratulate Liza Barry who is currently a reserve for the Senior Women's County Team and may still get the call up. Well done!!, Brendan Ward
+layout: post
+date: '2010-02-06T09:00:00.000Z'
+---
+
+Congratulations go out to Will Ferguson, Laura Kent and Ben Pedley who have been selected to represent Gloucestershire on March 13th at Crofton Park Birmingham in the Inter Counties Cross Country Championships. I would also like to Congratulate Liza Barry who is currently a reserve for the Senior Women's County Team and may still get the call up. Well done!!, Brendan Ward

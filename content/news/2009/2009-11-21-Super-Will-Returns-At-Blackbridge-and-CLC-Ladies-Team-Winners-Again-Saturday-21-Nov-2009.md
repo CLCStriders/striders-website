@@ -1,0 +1,63 @@
+---
+title: Super Will Returns At Blackbridge and CLC Ladies Team Winners Again! Saturday 21 Nov 2009
+description: The Gloucestershire Cross Country League at Blackbridge - 11 November 2009
+layout: post
+---
+
+**The Gloucestershire Cross Country League at Blackbridge - 11 November 2009**
+
+**Report**
+
+Will Ferguson finished an excellent 4th place in the 2nd Gloucestershire Cross Country League Fixture of the season held at Crypt School, Gloucester. Ferguson who is Studying at Imperial College London had a break from his studies to support his Club. Ben Pedley followed Ferguson Home with a fine 32nd Place, Rich Dare was next in 36th, Wayne Usher 54th, Dave Billingham 60th and the Clubs final A Team Scorer was Chris Hale in a solid 62nd place. CLC Striders Men's A Team Finished in 7th Place overall.
+
+The Performance of the Day came from CLC Striders Woman's A Team who Won the Team Event yet again and now lead the County Series by 22 points which is a remarkable achievement as this is only the Clubs Second Season in the League. Laura Kent finished an excellent 3rd, with Liza Barry running Superbly to Clinch 11th Place and Naomi Kellett Stormed through the field to finish in a highly respectable 27th place. The day was even more remarkable for the Striders Ladies Team as they also were first in the B Team Competition, C Team Competition and D Team Competition.
+
+**Results**
+
+**Men**
+
+4. Will Ferguson 32.18
+5. Ben Pedley 35.57
+6. Rich Dare 36.14
+7. Wayne Usher 37.13
+8. Dave Billingham 37.31 M40
+9. Chris Hale 37.34 M40
+69 Chris Driscall 38.12
+10. Phil Jowett 38.15 M40
+11. Lee Burge 39.24
+12. Matt Eggelton 39.25
+13. Billy Bradshaw 40.39 M45
+14. Dave Smeath 40.59
+15. Chris Slade 41.28 M40
+16. Mark Smith 43.19
+17. Simon Dee 43.59
+18. Rich Cannock 45.41
+
+Team Competition - 19 Teams Entered
+
+CLC A Team Finished 6th = 248 Points
+CLC B Team Finished 3rd = 547 Points
+CLC Masters Team Finished 6th = 300 Points
+
+**Women**
+
+3. Laura Kent 25.12 LV35
+4. Liza Barry 26.46
+5. Naomi Kellett 28.37 LV40
+6. Alexa Phoenix 29.03
+7. Rachel Vines 29.43
+8. Lisa Boyd 30.40
+9. Heather Eggelton 32.22
+10. Emma Skeen 32.44
+11. Amelia Mullins 32.54 LV35
+12. Louise Allsop 33.19
+13. Emma Loveridge 33.31
+14. Justine Hale 34.50 LV35
+15. Sylvia Koster 35.44 LV60
+
+Team Competition - 30 Teams Entered
+
+CLC A Team 1st = 41 Points
+CLC B Team 1st = 131 Points
+CLC C Team 1st = 234
+CLC D Team 1st = 264 Points

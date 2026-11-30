@@ -1,0 +1,70 @@
+---
+title: 'Glos XC League Race #1 10 Oct 2009'
+description: 'The Gloucestershire Cross Country League Race #1 10 October 2009'
+layout: post
+date: '2009-10-10T08:00:00.000Z'
+---
+
+**The Gloucestershire Cross Country League Race #1 10 October 2009**
+
+**Report**
+
+Laura Kent was the star performer for CLC Striders Ladies Team in the first Glos Cross Country League race of the season held at cotswold farm park. Kent stayed with the leading group from the start, and only lost the race by a whisker, having a very entertaining sprint finish with local star athlete steph lane from Bourton.
+
+Both Liza Barry and Rachel Vines supported Kent well by finishing 11th and 21st respectively. This meant the Striders women won the Team race by 11 points from Gloucester AC, which is a fantastic performance as this is only the clubs second season in the league. Rich Dare led the mens Team home in a well deserved 15th position, and was backed up well by New signing Ben Pedley 35th, V40 Dave Billingham 37th, Ashley Bishop 39th, Matt Eggelton 58th, and Lee Buge in 61st. The Striders Men finished in a fine 6th place. Inis amais had a great run to win the under 13 girls race for CLC Striders, and was followed home by Isobel nolding in 10th, and Georgia gordon in 12th place. The under 13's Team finished in 3rd place. Zenab weyers led home the under 17 girls Striders team, and finished in a very respectable 9th place, she was followed in by Ashleigh brooks in 14th place.
+
+**Results**
+
+**Women**2. Laura Kent 24.57 - L35 11. Liza Barry 27.15 21 Rachel Vines 28.28 54. Heather Eggelton 32.02 58 Amelia Mullins 32.47 -L35 72. Sylvia Koster 34.45 - L60 80. Jill Harsent 36.15 - L50 81. Tracey Densham 36.18 - L40 91. Dawn Addinall 37.41 - L55 Teams -26 Completed 1. CLC Striders A =34 2. Gloucester AC A = 45 3. Stroud And District AC A 45 18. CLC Striders B = 184 26. CLC Striders C = 252 Vets Teams 5. CLC Striders A = 132 **Men**15. Rich Dare 34.41 35. Ben Pedley 36.24 37. Dave Billingham 36.28 - M40 39. Ashley Bishop 36.36 58. Matt Eggelton 38.24 61. Lee Burge 38.37 64. Paul Smith 38.45 73. Chris Driskell 39.30 75. Phil Jowett 39.32 - M40 83. Billy Bradshaw 40.05 - M45 90. Chris Slade 40.52 - M40 96. Ian Daniels 41.19 - M45 122. Tony Stanton 44.19 - M60 Teams - 16 Completed 6th CLC Striders A = 245 11. CLC Striders B = 481 Vets Teams 7. CLC Striders A = 285 **Under 13 Girls**1. Inais Amais 12.09 10. Isobel Nolding 13.06 12. Georgia Gordon 13.14 32. Annabel Lawrence 14.38 40. Zara Britton- Jones 15.27 46. Katy Mallinson 16.07 47. Emma Meecham - Jones 16.21 Teams - 11 Completed 3rd CLC Striders A = 23 11. CLC Striders B = 118 **Under 17 Girls**9. Zenab Weyers 24.24 14. Ashleigh Brooks 25.26 Click [here](https://www.clcstriders-runningclub.co.uk/documents/Glos_CC_results_10October2009.pdf){target="_blank"}for the official results
+
+::map{name="100109w.jpg"}
+  :::area{alt="Race Winner" coords="677 27 696 48" shape="RECT"}
+  :::
+
+  :::area{alt="Sarah Greef" coords="379 28 393 45" shape="RECT"}
+  :::
+
+  :::area{alt="Rachel Vines" coords="354 28 368 46" shape="RECT"}
+  :::
+
+  :::area{alt="Anna Maughan" coords="303 28 318 46" shape="RECT"}
+  :::
+
+  :::area{alt="Dawn Addinall" coords="206 28 220 46" shape="RECT"}
+  :::
+
+  :::area{alt="Alex Evans" coords="86 28 103 46" shape="RECT"}
+  :::
+::
+
+::map{name="100109m.jpg"}
+  :::area{alt="Clive Scott" coords="63 31 76 45" shape="RECT"}
+  :::
+
+  :::area{alt="Paul Davies" coords="112 32 121 44" shape="RECT"}
+  :::
+
+  :::area{alt="Paul Stonuary" coords="118 32 129 43" shape="RECT"}
+  :::
+
+  :::area{alt="James Gibbs" coords="223 29 236 47" shape="RECT"}
+  :::
+
+  :::area{alt="David Smeath" coords="255 29 264 42" shape="RECT"}
+  :::
+
+  :::area{alt="Chris Hale" coords="263 28 272 43" shape="RECT"}
+  :::
+
+  :::area{alt="Rob Shute" coords="275 31 288 45" shape="RECT"}
+  :::
+
+  :::area{alt="Billy Bradshaw" coords="308 31 321 45" shape="RECT"}
+  :::
+
+  :::area{alt="Will Ferguson" coords="582 29 594 46" shape="RECT"}
+  :::
+
+  :::area{alt="Race Winner" coords="680 30 694 45" shape="RECT"}
+  :::
+::

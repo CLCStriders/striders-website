@@ -1,0 +1,232 @@
+@font-face {
+  font-family: 'Hindenburg';
+  src: url('/assets/fonts/Hindenburg-Italic.ttf') format('truetype');
+  font-weight: lighter;
+  font-style: italic;
+}
+
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source "../../../content/**/*";
+
+/* Static so component <style> blocks can always use these variables. */
+@theme static {
+  --color-club-green-50: #f1fcec;
+  --color-club-green-100: #e1f8d5;
+  --color-club-green-200: #c5f2b0;
+  --color-club-green-300: #9ee680;
+  --color-club-green-400: #76d552;
+  --color-club-green-500: #4cb228;
+  --color-club-green-600: #3a941e;
+  --color-club-green-700: #2e711a;
+  --color-club-green-800: #275a19;
+  --color-club-green-900: #234c18;
+  --color-club-green-950: #0e2909;
+
+  /* One easing curve for every transition on the site. */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Neutral roles that switch with the colour mode: surfaces, hairlines and three text roles. */
+@theme inline {
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+}
+
+:root {
+  --surface: #ffffff;
+  --raised: #f4f4f5;
+  --raised-hover: #ebebed;
+  --line: rgb(23 23 23 / 0.08);
+  --ink: #171717;
+  --ink-2: #525252;
+  --ink-3: #737373;
+  /* Club green that reads as text on the current surface. */
+  --accent-ink: var(--color-club-green-700);
+}
+
+.dark {
+  --surface: #19191b;
+  --raised: #232325;
+  --raised-hover: #2c2c2f;
+  --line: rgb(237 237 237 / 0.08);
+  --ink: #ededed;
+  --ink-2: #a1a1a6;
+  --ink-3: #85858b;
+  --accent-ink: var(--color-club-green-400);
+}
+
+body {
+  color: var(--ink);
+  position: relative;
+  isolation: isolate;
+  background-color: #ffffff;
+}
+
+.dark body {
+  background-color: #000000;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url('/assets/img/logo-light.svg');
+  background-repeat: no-repeat;
+  background-size: 400vh;
+  background-position: 75% center;
+  opacity: 0.5;
+}
+
+.dark body::before {
+  background-image: url('/assets/img/logo-dark.svg');
+}
+
+:where(a, button, summary):focus-visible {
+  outline: 2px solid var(--color-club-green-500);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.prose a:not(:is(h1, h2, h3, h4, h5, h6) a, .not-prose a) {
+  color: var(--accent-ink);
+}
+
+/* Headings carry anchor links; they should read as headings, not links. */
+.prose :is(h1, h2, h3, h4, h5, h6) a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.nav-header {
+  font-family: 'Hindenburg', sans-serif;
+  font-style: italic;
+  font-weight: lighter;
+  text-transform: uppercase;
+}
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+    transition-property: color, background-color, box-shadow, transform;
+    transition-duration: 150ms;
+    transition-timing-function: var(--ease-out);
+  }
+
+  .btn:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .btn-lg {
+    height: 44px;
+    padding: 0 20px;
+    font-size: 0.9375rem;
+  }
+
+  .btn-sm {
+    height: 32px;
+    padding: 0 12px;
+    font-size: 0.8125rem;
+  }
+
+  .btn-xs {
+    height: 24px;
+    padding: 0 8px;
+    gap: 4px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+  }
+
+  .btn-primary {
+    background-color: var(--color-club-green-500);
+    color: var(--color-club-green-950);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background-color: var(--color-club-green-400);
+  }
+
+  .btn-secondary {
+    background-color: var(--raised);
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background-color: var(--raised-hover);
+  }
+
+  .btn-current,
+  .btn-current:hover:not(:disabled) {
+    background-color: var(--ink);
+    color: var(--surface);
+    box-shadow: none;
+  }
+
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    color: var(--ink-2);
+    transition-property: color, background-color;
+    transition-duration: 150ms;
+    transition-timing-function: var(--ease-out);
+  }
+
+  .icon-btn:hover {
+    color: var(--ink);
+    background-color: var(--raised);
+  }
+}
+
+/* Reusable DataTables column helpers: apply via columnDefs.className */
+table.dataTable th.dt-nowrap,
+table.dataTable td.dt-nowrap {
+  white-space: nowrap !important;
+}
+
+table.dataTable th.dt-wrap,
+table.dataTable td.dt-wrap {
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Wraps between words only, so a column of names never narrows below its longest word. */
+table.dataTable th.dt-wrap-words,
+table.dataTable td.dt-wrap-words {
+  white-space: normal !important;
+  overflow-wrap: break-word;
+  word-break: normal;
+}

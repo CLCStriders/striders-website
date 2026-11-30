@@ -1,0 +1,12 @@
+---
+title: Worcester AC Open &#038; Swindon Park Run - 14th &#038; 16th June 2012
+description: What better way to spend a warm June summer's evening than a local track race?… Well, instead I paddled my way round a very wet and blustery 1500m at the Worcester Open Meeting on Thursday evening! All entrants were run in one race, a large field of 19 athletes in total. You'd think there would be someone to run with but the two men and one junior lady were too fast for me and in fact all the youngsters, were too erratically paced, going off like rockets for me to then have to pass them all back over the course of 3 and ¾ laps. Happy to finish in a time, quite close to my best, of 5:21.7, 1stas Senior lady, 2ndFemale overall.
+layout: post
+date: '2012-06-17T15:15:47.000Z'
+---
+
+What better way to spend a warm June summer's evening than a local track race?… Well, instead I paddled my way round a very wet and blustery 1500m at the Worcester Open Meeting on Thursday evening! All entrants were run in one race, a large field of 19 athletes in total. You'd think there would be someone to run with but the two men and one junior lady were too fast for me and in fact all the youngsters, were too erratically paced, going off like rockets for me to then have to pass them all back over the course of 3 and ¾ laps. Happy to finish in a time, quite close to my best, of 5:21.7, 1stas Senior lady, 2ndFemale overall.
+
+No picture I'm afraid as I don't own a waterproof camera!! Hoping for better conditions next time!
+
+Swindon Park Run on Saturday morning was also windy so didn't expect a pb but it was at least dry and I came away with a victory as 1st Lady and 11thoverall in a field of nearly 300. Again the time of 20:30 was not far from my best.

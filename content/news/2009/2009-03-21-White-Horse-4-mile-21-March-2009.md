@@ -1,0 +1,28 @@
+---
+title: White Horse 4 mile 21 March 2009
+description: The White Horse 4 Mile Grocery Run 21 March 2009
+layout: post
+date: '2009-03-21T09:00:00.000Z'
+---
+
+**The White Horse 4 Mile Grocery Run 21 March 2009**
+
+**Report**
+
+CLC Striders had a very successful day at the Gloucester Grocery 4 mile road race held at Sandhurst village near Gloucester.
+
+The ladies team won the team prize with Liza Barry finishing 2nd lady and breaking the ladies club record, Rachel Vines finishing 4th lady running a great pb, Tracey Densham finishing 43rd to break the ladies V35 club record, and Sylvia Koster finishing 44th and breaking the ladies V60 club record - and to cap it all both successfully won there respective categories.
+
+The mens team were led home by Chris Hale who finished in a very respectable 19th place in a time of 24.43 running a pb, Phil Jowett finished in 23rd running 25.43 to break the V40 club record, and Lee Burge finished in 27th place running a solid 27.07
+
+Thanks again for your efforts and support
+
+Kindest Regards.
+
+Bren
+
+**Results**
+
+**Route**
+
+The course consisted of a small run out from the White Horse restaurant back towards Gloucester, around a bollard, then a run back past the White Horse and onto the main loop, followed by a run back to the White Horse restaurant.

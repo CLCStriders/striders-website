@@ -1,0 +1,18 @@
+---
+title: Strider of the Month - January 2016
+date: "2016-02-04T19:31:57.000Z"
+author: Clark Lawson
+layout: post
+categories:
+  - Awards
+---
+
+<div style="float:right; padding: 10px 10px 10px 10px">
+ <img src="/images/2016/02/12633709_10153807532577357_2359257245167021949_o-200x300.jpg" alt="12633709_10153807532577357_2359257245167021949_o" width="200" height="300" />
+</div>
+
+The club are pleased to announce that Amelia Mullins is awarded the "Strider of the Month" accolade for January 2016.
+
+Amelia who has recently taken over the Treasurer duties on the club committee, is a strong and regular member of our ladies Cross Country team for the last few seasons.
+
+This year, she has proven to be a force to be reckoned with on the road with recently setting a LV40 5 mile club record at the Lind Franks race.
