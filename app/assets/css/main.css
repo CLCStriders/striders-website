@@ -230,3 +230,10 @@ table.dataTable td.dt-wrap-words {
   overflow-wrap: break-word;
   word-break: normal;
 }
+
+/* Tables sit outside the prose styles, so their links copy the look of links in page text. */
+table.dataTable td a {
+  color: var(--accent-ink);
+  font-weight: 500;
+  text-decoration: underline;
+}
