@@ -41,7 +41,7 @@ The committee take the safety of Club members seriously, as a club with no emplo
 
 ###### Risk assessments
 
-The ensure the safety of Club members, risk assessments have been produced around club activities:
+To ensure the safety of Club members, risk assessments have been produced around club activities:
 
 [Covid-19 risk assessment](/assets/Covid-19-risk-assessment.pdf).
 
