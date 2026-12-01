@@ -117,7 +117,7 @@ export default defineNuxtConfig({
 
   compatibilityDate: "2025-02-19",
 
-  site: { url: "https://striders-nuxt.vercel.app" },
+  site: { url: "https://www.clcstriders.co.uk" },
 
   vite: {
     plugins: [tailwindcss()],
