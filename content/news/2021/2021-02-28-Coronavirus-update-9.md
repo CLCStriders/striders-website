@@ -31,4 +31,4 @@ The Committee has received regular updates from England Athletics providing guid
 One of the key items the Committee have had to work on is a [Covid-19 Action Plan and Risk Assessment](/assets/Covid-19-risk-assessment.pdf) which is available on the club website. Please do take the time to review this to ensure you are aware of the contents.
 
 The Committee will continue to monitor guidance and government advice to ensure we adhere to the rules set out and maintain a Covid safe environment for members.
-If you have any questions please email [secretary@clcstriders-runningclub.co.uk](mailto:secretary@clcstriders-runningclub.co.uk)
+If you have any questions please email [secretary@clcstriders.co.uk](mailto:secretary@clcstriders.co.uk)

@@ -15,4 +15,4 @@ As you will know, as of Monday 14 September it was made illegal to socialise in 
 At this time CLC Striders will continue to operate as if has been over the past few weeks, with Mondays as a 4-6 mile social run with pace-based groups of 2-6 runners and Wednesday interval sessions organised on a sign-up basis. This enables members to enjoy their running and push themselves whilst enabling the club to welcome new runners to join in with our fantastic activities.
 
 The Committee will continue to monitor guidance and government advice to ensure we adhere to the rules set out and maintain a Covid safe environment for members.
-If you have any questions please email [secretary@clcstriders-runningclub.co.uk](mailto:secretary@clcstriders-runningclub.co.uk)
+If you have any questions please email [secretary@clcstriders.co.uk](mailto:secretary@clcstriders.co.uk)

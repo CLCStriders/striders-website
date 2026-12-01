@@ -17,4 +17,4 @@ The road relays due to take place on Saturday have been canceled and a decision 
 
 We appreciate that this news is far from ideal and we thank you all for your understanding and continued support of the club at this difficult time.
 
-If you have any questions or concerns please email [secretary@clcstriders-runningclub.co.uk](mailto:secretary@clcstriders-runningclub.co.uk).
+If you have any questions or concerns please email [secretary@clcstriders.co.uk](mailto:secretary@clcstriders.co.uk).

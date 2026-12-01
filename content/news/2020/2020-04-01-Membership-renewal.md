@@ -29,7 +29,7 @@ To complete and submit the membership form you will need to read and accept the 
 Your renewal fee is normally due within 28 days of receiving the EA payment link. However, because of the suspension of all athletic activities until 31st May, EA have extended their deadline for athlete registrations from 30th June to 31st August 2020. In line with this, the club has also extended the membership renewal deadline to 31st August, although prompt payment is preferred if it will not cause hardship.
 On receipt of payment your club membership and EA registration is usually activated within a few hours, although there may be some delay if EA's portal is experiencing high renewal request volumes.
 
-If you have any questions please email me at [membership@clcstriders-runningclub.co.uk](mailto:membership@clcstriders-runningclub.co.uk).
+If you have any questions please email me at [membership@clcstriders.co.uk](mailto:membership@clcstriders.co.uk).
 
 Thanks
 

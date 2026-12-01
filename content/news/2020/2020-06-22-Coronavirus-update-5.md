@@ -20,6 +20,6 @@ has been produced and made available to those attending training. Members attend
 
 The speed training session will be undertaken in 4 groups of 6 at different locations around Pittville Park.
 
-If you have any questions or concerns please email [secretary@clcstriders-runningclub.co.uk](mailto:secretary@clcstriders-runningclub.co.uk).
+If you have any questions or concerns please email [secretary@clcstriders.co.uk](mailto:secretary@clcstriders.co.uk).
 
 CLC Striders Committee

@@ -8,7 +8,7 @@ sitemap:
 
 Whether you're fairly new to running, trying out a club for the first time or an experienced athlete chasing PBs, our training has something for you. We cater for a range of paces, so if you can run 4 miles (6.4km) in around 36 minutes or less, come and give us a try.
 
-All our sessions are free for members, and you're welcome to try a few before you join. Members also receive a weekly email with details of the planned sessions. For more information, or to let us know you're coming along for the first time, email [training@clcstriders.co.uk](mailto:training@clcstriders-runningclub.co.uk).
+All our sessions are free for members, and you're welcome to try a few before you join. Members also receive a weekly email with details of the planned sessions. For more information, or to let us know you're coming along for the first time, email [training@clcstriders.co.uk](mailto:training@clcstriders.co.uk).
 
 **Where we meet:** [CLC Health & Fitness Centre](https://www.google.com/maps/search/?api=1&query=CLC+Health+%26+Fitness+Centre%2C+Malvern+Road%2C+Cheltenham), Malvern Road, on the paved area just inside the main gate. There's free parking behind the centre, and toilets inside (just tell reception you're with the running club).
 

@@ -25,6 +25,6 @@ The awards available are the following:
 - Dave Moorcroft Award ( for service or exceptional performance )
 - Spirit of the Club Award ( someone who typifies the spirit of CLC Striders through volunteering or competing)
 
-Nominations to be sent to [races@clcstriders-runningclub.co.uk](mailto:races@clcstriders-runningclub.co.uk) by Tuesday 12 May 2020.
+Nominations to be sent to [races@clcstriders.co.uk](mailto:races@clcstriders.co.uk) by Tuesday 12 May 2020.
 
 Winners will be announced in due course with an awards celebration and presentation once gatherings can resume.

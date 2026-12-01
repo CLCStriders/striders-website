@@ -34,7 +34,7 @@ Please also take into account elevation on your route, any overall decline of ov
 
 Please also respect current restrictions and do this from your home or find a route close to your home that you can easily run to and use as a warm up/cool down home.
 
-Please submit your evidence to [races@clcstriders-runningclub.co.uk](mailto:races@clcstriders-runningclub.co.uk) by midnight on Saturday 2nd May.
+Please submit your evidence to [races@clcstriders.co.uk](mailto:races@clcstriders.co.uk) by midnight on Saturday 2nd May.
 
 *(Evidence can be from any source: ideally a Garmin Connect/Strava activity link but as we want this to be all inclusive, a screenshot or photo from whatever running watch or App that you use, even a description of your route with stopwatch time if no 'running' watch is fine. For anyone on Strava please title your run 'CLC Striders Virtual Team Pentathlon - insert distance here' to make it easy for us to see)*
 

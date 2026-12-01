@@ -27,4 +27,4 @@ Can I remind you all of the UK Government advice to support the UK's response by
 - accepting that the advice for managing COVID-19 for most people will be [self-isolation](https://www.gov.uk/government/publications/wuhan-novel-coronavirus-self-isolation-for-patients-undergoing-testing/advice-sheet-home-isolation) at home and simple over-the-counter medicines.
 - checking for new advice as the situation changes.
 
-If you have any questions or concerns please email [secretary@clcstriders-runningclub.co.uk](mailto:secretary@clcstriders-runningclub.co.uk)
+If you have any questions or concerns please email [secretary@clcstriders.co.uk](mailto:secretary@clcstriders.co.uk)

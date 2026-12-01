@@ -63,7 +63,7 @@ The [Club social media policy](/assets/Policies/CLC-Striders-Social-media-policy
 
 CLC Striders is committed to ensuring that all members can participate in club activities in an enjoyable and safe environment. All members are entitled to a duty of care and to be protected from abuse. The [Club Welfare Policy](/assets/Policies/CLC-Striders-Welfare-Policy.pdf) outlines the club’s approach, responsibilities and policy & procedures to safeguarding of all members.
 
-The Club Welfare Officers are Matt Ashman and Amelia Mullins, any issues can be raised via [secretary@clcstriders-runningclub.co.uk](mailto:secretary@clcstriders-runningclub.co.uk)
+The Club Welfare Officers are Matt Ashman and Amelia Mullins, any issues can be raised via [secretary@clcstriders.co.uk](mailto:secretary@clcstriders.co.uk)
 
 #### Club Awards
 

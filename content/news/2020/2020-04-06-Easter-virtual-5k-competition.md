@@ -17,7 +17,7 @@ For the individual event, winners will be the men and women with the highest age
 You will need to run your 5km leg any time from Easter Sunday 12th April to Sunday 19th April. Please also take into account elevation on your 5k road route, any significant decline will be taken into account/penalised.
 Please also respect current restrictions and do this from your home or find a route close to your home that you can easily run to and use as a warm up/cool down home!
 
-Please submit your evidence to the email address below by midnight on Sunday 19th April to [races@clcstriders-runningclub.co.uk](mailto:races@clcstriders-runningclub.co.uk).
+Please submit your evidence to the email address below by midnight on Sunday 19th April to [races@clcstriders.co.uk](mailto:races@clcstriders.co.uk).
 
 Evidence can be from any source: a screenshot or photo from whatever running watch or App that you use, even a description of your route with stopwatch time if no 'running' watch is fine. For anyone on Strava please title your run 'CLC Striders 5km Virtual Race' to make it easy for us to see.
 

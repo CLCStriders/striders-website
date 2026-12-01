@@ -32,4 +32,4 @@ The 2026/27 membership fees are:
 
 When you've decided you want to join, please complete the online [membership form](/membership-form). Once your application has been processed you will be emailed a link allowing you to pay your membership fee securely online via the England Athletics website. Membership fees are due within 14 days of receipt of the payment link.
 
-The club's privacy statement can be found [here](/privacy). For further information please email [membership@clcstriders-runningclub.co.uk](mailto:membership@clcstriders-runningclub.co.uk).
+The club's privacy statement can be found [here](/privacy). For further information please email [membership@clcstriders.co.uk](mailto:membership@clcstriders.co.uk).

@@ -20,7 +20,7 @@ Our Sessions
 
 # Road Run - Monday 6.30pm CLC Sports Centre
 
-We meet at the CLC Sports Centre on Monday evenings at 18.30 and offer two groups: a four mile sociable run and a six mile run at a range of paces. If you would like to try a Monday session, please come along to the [CLC Sports Centre](https://maps.google.co.uk/maps?q=gl50+2nx&hl=en&sll=51.89445,-2.081823&sspn=0.038984,0.122395&t=h&hnear=GL50+2NX,+United+Kingdom&z=16){target="_blank"}at 6.25 pm on Monday evening and ask to speak to one of our club captains. You can also email us at [](mailto:training@clcstriders-runningclub.co.uk){target="_blank"}[training@clcstriders-runningclub.co.uk](mailto:training@clcstriders-runningclub.co.uk).
+We meet at the CLC Sports Centre on Monday evenings at 18.30 and offer two groups: a four mile sociable run and a six mile run at a range of paces. If you would like to try a Monday session, please come along to the [CLC Sports Centre](https://maps.google.co.uk/maps?q=gl50+2nx&hl=en&sll=51.89445,-2.081823&sspn=0.038984,0.122395&t=h&hnear=GL50+2NX,+United+Kingdom&z=16){target="_blank"}at 6.25 pm on Monday evening and ask to speak to one of our club captains. You can also email us at [](mailto:training@clcstriders.co.uk){target="_blank"}[training@clcstriders.co.uk](mailto:training@clcstriders.co.uk).
 
 All our routes are circular, starting and finishing at the [CLC Sports Centre](https://maps.google.co.uk/maps?q=gl50+2nx&hl=en&sll=51.89445,-2.081823&sspn=0.038984,0.122395&t=h&hnear=GL50+2NX,+United+Kingdom&z=16){target="_blank"}:
 
