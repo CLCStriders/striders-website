@@ -20,8 +20,8 @@ A sociable 4 or 6 mile run in groups of different paces, each with an experience
 
 ##### Current Monday route: Christmas lights
 
-- 4M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 4M.gpx" title="Christmas lights 4M route"}
-- 6M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 6M.gpx" title="Christmas lights 6M route"}
+- 4M - :gpx-preview-link{src="/assets/gpx/4.5m_Christmas_Lights_2026.gpx" title="Christmas lights 4M route"}
+- 6M - :gpx-preview-link{src="/assets/gpx/6m_Christmas_Lights_2026.gpx" title="Christmas lights 6M route"}
 
 We change the route every few weeks. Other routes we use include:
 
