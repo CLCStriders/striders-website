@@ -31,8 +31,8 @@ We change the route every few weeks. Other routes we use include:
   - 6M - :gpx-preview-link{src="/assets/gpx/Benhall & Warden Hill - 6M.gpx" title="Benhall and Warden Hill 6M route"}
 - Christmas lights
 
-  - 4M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 4M.gpx" title="Christmas lights 4M route"}
-  - 6M - :gpx-preview-link{src="/assets/gpx/Christmas lights - 6M.gpx" title="Christmas lights 6M route"}
+  - 4M - :gpx-preview-link{src="/assets/gpx/4.5m_Christmas_Lights_2026.gpx" title="Christmas lights 4M route"}
+  - 6M - :gpx-preview-link{src="/assets/gpx/6m_Christmas_Lights_2026.gpx" title="Christmas lights 6M route"}
 - Honeybourne & Hewlett Rd / Hales Road
 
   - 4M / 6km - :gpx-preview-link{src="/assets/gpx/Honeybourne & Hewlett Rd-Hales Road - 4M.gpx" title="Honeybourne and Hewlett 4M route"}
